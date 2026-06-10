@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Calculadora </title>
+    <link rel="stylesheet" href="./sytle.css">
+</head>
+
+<body>
+    <!-- container principal-->
+    <div class="calculadora">
+
+        <!-- tela dos resultados-->
+        <input type="text" id="tela" disabled></input>
+
+        <!-- botões-->
+        <div class="botoes"></div>
+
+        <!-- primeira linha de botões -->
+        <div class="linha-botoes"> 
+            <button   onclick= "limparTela()" class="delete"> C </button>
+            <button   onclick= "adicionarValor('/')" class="operador"> / </button>
+            <button   onclick= "adicionarValor('x')" class="operador"> x </button>
+            <button   onclick= "apagarUltimo()" class="delete"> Del </button>
+
+        </div>
+
+        <!-- segunda linha -->
+        <div class="linha-botoes"> 
+            <button   onclick= "adicionarValor('7')"  class="linha2"> 7 </button>
+            <button   onclick= "adicionarValor('8')" class="linha2"> 8 </button>
+            <button   onclick= "adicionarValor('9')" class="linha2"> 9 </button>
+            <button   onclick= "adicionarValor('-')" class="operador"> - </button>
+
+        </div>
+
+        <!-- terceira linha-->
+        <div class="linha-botoes"> 
+            <button   onclick= "adicionarValor('4')" class="linha3"> 4 </button>
+            <button   onclick= "adicionarValor('5')" class="linha3"> 5 </button>
+            <button   onclick= "adicionarValor('6')" class="linha3"> 6 </button>
+            <button   onclick= "adicionarValor('+')" class="operador"> + </button>
+
+        </div>
+
+        <!-- quarta linha-->
+        <div class="linha-botoes"> 
+            <button   onclick= "adicionarValor('1')" class="linha4"> 1 </button>
+            <button   onclick= "adicionarValor('2')" class="linha4"> 2 </button>
+            <button   onclick= "adicionarValor('3')" class="linha4"> 3 </button>
+            <button  onclick="calcularResultado()" class="operador"> = </button>
+
+        </div>
+
+        <!-- ultima linha -->
+        <div class="linha-botoes"> 
+            <button   onclick= "adicionarValor('0')" class="linha5"> 0 </button>
+            <button   onclick= "adicionarValor('.')" class="linha5"> . </button>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
